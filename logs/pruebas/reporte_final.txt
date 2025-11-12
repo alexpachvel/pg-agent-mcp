@@ -1,0 +1,124 @@
+
+REPORTE FINAL INTEGRAL - MCP POSTGRESQL
+========================================
+
+Fecha y hora: 2025-11-12T04:41:49.253Z
+Tiempo total de ejecución: 212ms
+
+CONEXIONES A BASES DE DATOS
+---------------------------
+postgres: EXITOSA
+produccion: EXITOSA
+
+DIAGNÓSTICO DE ESQUEMAS
+-----------------------
+postgres: EXITOSO (9 esquemas totales, recursosHumanos: NO EXISTE)
+produccion: EXITOSO (4 esquemas totales, recursosHumanos: NO EXISTE)
+
+OPERACIONES DE LIMPIEZA
+-----------------------
+postgres: NO NECESARIO
+produccion: NO NECESARIO
+
+VALIDACIONES DE INTEGRIDAD
+--------------------------
+postgres: EXITOSO
+produccion: EXITOSO
+
+RESUMEN EJECUTIVO
+-----------------
+Estado general: COMPLETADO
+Conexiones exitosas: 2/2
+Diagnósticos exitosos: 2/2
+Limpiezas exitosas: 2/2
+Validaciones exitosas: 2/2
+
+DETALLES COMPLETOS
+------------------
+{
+  "timestamp": "2025-11-12T04:41:49.253Z",
+  "conexiones": [
+    {
+      "success": true,
+      "database": "postgres"
+    },
+    {
+      "success": true,
+      "database": "produccion"
+    }
+  ],
+  "diagnosticos": [
+    {
+      "success": true,
+      "database": "postgres",
+      "totalSchemas": 9,
+      "recursosHumanosExists": false
+    },
+    {
+      "success": true,
+      "database": "produccion",
+      "totalSchemas": 4,
+      "recursosHumanosExists": false
+    }
+  ],
+  "limpiezas": [
+    {
+      "success": true,
+      "database": "postgres",
+      "cleaned": false,
+      "message": "Esquema no existe"
+    },
+    {
+      "success": true,
+      "database": "produccion",
+      "cleaned": false,
+      "message": "Esquema no existe"
+    }
+  ],
+  "validaciones": [
+    {
+      "success": true,
+      "database": "postgres",
+      "checks": {
+        "Consulta de esquemas": {
+          "success": true,
+          "count": "9"
+        },
+        "Consulta de tablas": {
+          "success": true,
+          "count": "9"
+        },
+        "Consulta de secuencias": {
+          "success": true,
+          "count": "7"
+        }
+      }
+    },
+    {
+      "success": true,
+      "database": "produccion",
+      "checks": {
+        "Consulta de esquemas": {
+          "success": true,
+          "count": "4"
+        },
+        "Consulta de tablas": {
+          "success": true,
+          "count": "0"
+        },
+        "Consulta de secuencias": {
+          "success": true,
+          "count": "0"
+        }
+      }
+    }
+  ],
+  "resumen": {
+    "tiempoTotal": "212ms",
+    "conexionesExitosas": 2,
+    "diagnosticosExitosos": 2,
+    "limpiezasExitosas": 2,
+    "validacionesExitosas": 2,
+    "estadoGeneral": "COMPLETADO"
+  }
+}

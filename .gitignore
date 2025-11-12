@@ -1,0 +1,81 @@
+# Dependencias de Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+bun-debug.log*
+
+# Lockfiles de diferentes package managers
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+bun.lockb
+
+# Archivos temporales
+*.tmp
+*.temp
+*.log
+*.cache
+
+# Archivos de configuración sensibles
+config/conexiones/.env
+config/conexiones/*.key
+config/conexiones/*secret*
+config/conexiones/*password*
+
+# Logs de pruebas
+logs/pruebas/*.log
+logs/pruebas/temp_*
+logs/pruebas/debug_*
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Archivos de IDE
+.vscode/settings.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos de compilación
+build/
+dist/
+*.tsbuildinfo
+
+# Archivos de base de datos locales (si existen)
+*.db
+*.sqlite
+*.sqlite3
+
+# Archivos de respaldo
+*.bak
+*.backup
+*~
+
+# Archivos de configuración temporal
+temp_*
+demo_*
+test_*.js
+test_*.ts
+test_*.json
+
+# Directorios temporales
+.kilocode/
+originales/
+tests/
+
+# Archivos específicos del proyecto que no deben versionarse
+temp_index.js
+temp_index.ts
+temp_package.json
+temp_tsconfig.json
+temp_mcp.json
+check_db.js
+demo_mcp.js
+jest.config.js
+test_completo_mcp.js
+test_transaction.js

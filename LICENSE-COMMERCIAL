@@ -1,0 +1,120 @@
+Licencia Comercial PG-Agent MCP
+===============================
+
+Para uso empresarial y comercial del sistema PG-Agent MCP, se requiere
+una licencia comercial separada.
+
+Este documento describe los términos y precios para licencias comerciales
+del sistema PG-Agent MCP.
+
+📋 Información del Licenciador
+-------------------------------
+Licenciador: Alejandro Pacheco Velázquez
+Email: alexpachvel@gmail.com
+Sitio Web: https://portalintegral.com
+Repositorio: https://github.com/alexpachvel/pg-agent-mcp
+
+💰 Precios de Licencias Empresariales
+=====================================
+
+1. Licencias Empresariales
+--------------------------
+- **Pequeñas Empresas**: $499/anual por servidor
+- **Medianas Empresas**: $1,999/anual por servidor
+- **Grandes Empresas**: $4,999/anual por servidor
+
+*Definiciones:*
+- Pequeña Empresa: ≤ 50 empleados
+- Mediana Empresa: 51-500 empleados
+- Gran Empresa: > 500 empleados
+
+2. Servicios de Consultoría
+---------------------------
+- **Implementación**: $2,500-5,000 por proyecto
+- **Soporte Premium**: $500/mes adicional
+- **Entrenamiento**: $1,000 por sesión (máximo 10 personas)
+
+3. Royalty Automático
+---------------------
+- **15% de ingresos** de sublicencias
+- **15% de servicios** basados en PG-Agent MCP
+
+💼 Términos de Licencia
+=======================
+
+Alcance de la Licencia
+----------------------
+La licencia comercial incluye:
+- ✅ Uso en producción ilimitado
+- ✅ Soporte técnico prioritario
+- ✅ Actualizaciones de seguridad
+- ✅ Acceso a nuevas funcionalidades
+- ✅ Derechos de distribución interna
+
+Limitaciones
+------------
+- ❌ Redistribución externa sin royalty
+- ❌ Modificación del código fuente sin autorización
+- ❌ Uso en servicios cloud públicos sin acuerdo adicional
+
+Condiciones de Pago
+-------------------
+- **Pago Anual**: Anticipado por año completo
+- **Facturación**: Mensual o anual según preferencia
+- **Moneda**: USD (Dólares Estadounidenses)
+- **Métodos**: Transferencia bancaria, PayPal, Stripe
+
+Royalty y Reportes
+------------------
+- **Reportes Trimestrales**: Obligatorios para sublicencias
+- **Cálculo de Royalty**: Sobre ingresos brutos de sublicencias
+- **Pago de Royalty**: Dentro de 30 días de cada trimestre
+- **Auditoría**: Derecho de auditoría financiera anual
+
+Soporte Incluido
+----------------
+- **Email Support**: 24/7 para licencias enterprise
+- **Response Time**: 4 horas para issues críticos
+- **Actualizaciones**: Acceso inmediato a parches de seguridad
+- **Consultoría**: 10 horas incluidas por año
+
+📞 Contacto para Licencias
+==========================
+
+Email: licensing@pg-agent-mcp.dev
+Sitio Web: https://portalintegral.com/licensing
+Teléfono: +52 [Número de contacto]
+
+Formulario de Contacto:
+https://portalintegral.com/contact?service=pg-agent-mcp-licensing
+
+📄 Documentos Legales
+=====================
+
+- **Contrato de Licencia**: Disponible bajo solicitud
+- **Términos de Servicio**: Incluido en contrato
+- **Política de Privacidad**: https://portalintegral.com/privacy
+- **Acuerdos de Nivel de Servicio**: SLA incluido
+
+⚖️ Consideraciones Legales
+==========================
+
+Esta licencia comercial es independiente de la Business Source License (BSL)
+y proporciona derechos adicionales para uso empresarial.
+
+La BSL permite uso gratuito para desarrollo y testing, pero requiere
+licencia comercial para uso productivo/empresarial.
+
+Todos los derechos de propiedad intelectual se mantienen reservados
+al licenciador.
+
+📅 Vigencia
+===========
+
+- **Fecha de Emisión**: Noviembre 2025
+- **Versión**: 1.0
+- **Próxima Revisión**: Anual
+
+---
+
+*Para adquirir una licencia comercial, contacte a licensing@pg-agent-mcp.dev*

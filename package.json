@@ -1,0 +1,76 @@
+{
+  "name": "pg-agent-mcp",
+  "version": "1.0.0",
+  "description": "Sistema avanzado MCP para gestión DDL de PostgreSQL con capacidades agenticas completas - Compatible con Grok, ChatGPT y Claude",
+  "type": "module",
+  "main": "scripts/migracion/prueba_final_integral.js",
+  "author": "Alejandro Pacheco Velázquez <alexpachvel@gmail.com>",
+  "license": "BSL-1.1",
+  "homepage": "https://portalintegral.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexpachvel/pg-agent-mcp"
+  },
+  "bugs": {
+    "url": "https://github.com/alexpachvel/pg-agent-mcp/issues"
+  },
+  "keywords": [
+    "postgresql",
+    "mcp",
+    "ddl",
+    "database",
+    "agent",
+    "ai",
+    "grok",
+    "chatgpt",
+    "claude",
+    "enterprise",
+    "sql",
+    "migration"
+  ],
+  "scripts": {
+    "postinstall": "echo '✅ PG-Agent MCP instalado correctamente - Ejecuta: npm run dev'",
+    "start": "node scripts/check-deps.js && node scripts/migracion/prueba_final_integral.js",
+    "dev": "node scripts/check-deps.js && node scripts/migracion/prueba_final_integral.js",
+    "test": "node scripts/check-deps.js && jest",
+    "test:watch": "node scripts/check-deps.js && jest --watch",
+    "test:coverage": "node scripts/check-deps.js && jest --coverage",
+    "test:integration": "node scripts/check-deps.js && node scripts/migracion/prueba_final_integral.js",
+    "diagnostico": "node scripts/check-deps.js && node scripts/diagnostico/diagnosticar_esquemas.js",
+    "limpieza": "node scripts/check-deps.js && node scripts/limpieza/limpiar_recursosHumanos.js",
+    "migracion": "node scripts/check-deps.js && node scripts/migracion/validar_sql_corregido.js",
+    "build": "echo 'Build completado - PG-Agent MCP listo'",
+    "setup": "node scripts/setup.js",
+    "setup:npm": "npm install",
+    "setup:pnpm": "pnpm install",
+    "setup:bun": "bun install",
+    "setup:yarn": "yarn install",
+    "install:all": "node scripts/install.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.4.0",
+    "pg": "^8.11.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/jest": "^29.5.0",
+    "@types/pg": "^8.10.0",
+    "typescript": "^5.0.0",
+    "jest": "^29.7.0",
+    "crypto": "^1.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "os": [
+    "linux",
+    "darwin",
+    "win32"
+  ],
+  "funding": {
+    "type": "individual",
+    "url": "https://github.com/sponsors/alexpachvel"
+  }
+}

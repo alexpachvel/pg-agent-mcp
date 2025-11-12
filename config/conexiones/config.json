@@ -1,0 +1,33 @@
+{
+  "database": {
+    "type": "postgresql",
+    "host": "localhost",
+    "port": 5432,
+    "name": "produccion",
+    "user": "postgres",
+    "password": "master"
+  },
+  "paths": {
+    "script": "01-crea_recursosHumanos-corregido.sql",
+    "log": "logs/",
+    "test_conectividad": "test_conectividad.sql",
+    "test_ejecucion": "test_ejecucion.sql",
+    "verificar_integridad": "verificar_integridad.sql"
+  },
+  "env": {
+    "variables": [
+      "PGHOST=localhost",
+      "PGPORT=5432",
+      "PGDATABASE=produccion",
+      "PGUSER=postgres",
+      "PGPASSWORD=master"
+    ]
+  },
+  "connectivity_tests": {
+    "psql": "psql -h localhost -p 5432 -U postgres -d master -c 'SELECT 1;'",
+    "python_psycopg2": "python -c \"import psycopg2; conn = psycopg2.connect(host='localhost', port=5432, dbname='postgres', user='postgres', password='master'); print('Conexión exitosa'); conn.close()\"",
+    "telnet": "telnet localhost 5432",
+    "curl": "curl -f http://localhost:5432/ || echo 'No HTTP endpoint'",
+    "docker": "docker ps | findstr postgres"
+  }
+}
